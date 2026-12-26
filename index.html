@@ -2,33 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no"
-    />
-    <meta name="theme-color" content="#201c17" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <title>Kiki</title>
-    <!-- Resolve the theme before first paint (stored choice, else system) so
-         there's no flash of the wrong palette. -->
-    <script>
-      (function () {
-        try {
-          var t = localStorage.getItem("kiki:theme");
-          if (t !== "light" && t !== "dark") {
-            t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-          }
-          document.documentElement.dataset.theme = t;
-        } catch (e) {
-          document.documentElement.dataset.theme = "dark";
-        }
-      })();
-    </script>
-    <script type="module" crossorigin src="/kiki/assets/index-D7grF7gU.js"></script>
-    <link rel="stylesheet" crossorigin href="/kiki/assets/index-9OnNsE9G.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#0d4038" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://xukxflgylkxovkrtfjnb.auth.eu-central-1.nhost.run https://xukxflgylkxovkrtfjnb.graphql.eu-central-1.nhost.run; base-uri 'none'; form-action 'none'; object-src 'none'" />
+    <title>Kiki · Personal ledger</title>
+    <script type="module" crossorigin src="/kiki/assets/index-BKq0qVxx.js"></script>
+    <link rel="stylesheet" crossorigin href="/kiki/assets/index-BNeg72DX.css">
   </head>
   <body>
     <div id="root"></div>
+    <noscript>Enable JavaScript to unlock your encrypted ledger.</noscript>
   </body>
 </html>
